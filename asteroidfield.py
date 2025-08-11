@@ -1,6 +1,5 @@
 import pygame
 import random
-from asteroid import Asteroid
 from constants import *
 
 
@@ -33,6 +32,7 @@ class AsteroidField(pygame.sprite.Sprite):
         self.spawn_timer = 0.0
 
     def spawn(self, radius, position, velocity):
+        from asteroid import Asteroid
         asteroid = Asteroid(position.x, position.y, radius)
         asteroid.velocity = velocity
 
